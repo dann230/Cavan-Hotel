@@ -1,3 +1,6 @@
+
+const ASSET = `${import.meta.env.BASE_URL}assets/aistudio/`;
+
 export type RoomCategory = 'suite' | 'room';
 
 export interface HotelRoom {
@@ -58,9 +61,9 @@ export const HOTEL_CONTACT = {
     'https://www.google.com/maps/search/?api=1&query=32+Ogunmwenyi+Rd,+Oka,+Benin+City+300102,+Edo,+Nigeria',
 };
 
-export const HOTEL_LOGO = '/assets/aistudio/image_5f8da8f4.png';
-export const HERO_IMAGE = '/assets/aistudio/image_c2a14e43.png';
-export const DINING_BAR_IMAGE = '/assets/aistudio/image_30bfa56b.png';
+export const HOTEL_LOGO = `${ASSET}image_5f8da8f4.png`;
+export const HERO_IMAGE = `${ASSET}image_c2a14e43.png`;
+export const DINING_BAR_IMAGE = `${ASSET}image_30bfa56b.png`;
 
 export const HOTEL_ROOMS: HotelRoom[] = [
   {
@@ -71,10 +74,10 @@ export const HOTEL_ROOMS: HotelRoom[] = [
     sizeSqm: 58,
     bedType: 'King Bed & Salon',
     maxGuests: 2,
-    image: '/assets/aistudio/image_0b47c0fa.png',
+    image: `${ASSET}image_0b47c0fa.png`,
     images: [
-      '/assets/aistudio/image_0b47c0fa.png',
-      '/assets/aistudio/image_402224c9.png',
+      `${ASSET}image_0b47c0fa.png`,
+      `${ASSET}image_402224c9.png`,
     ],
     transitionMode: 'blend',
     tagline: 'Private living salon with recessed lighting and executive bedroom',
@@ -95,7 +98,7 @@ export const HOTEL_ROOMS: HotelRoom[] = [
     sizeSqm: 44,
     bedType: 'King Bed',
     maxGuests: 2,
-    image: '/assets/aistudio/image_83098141.png',
+    image: `${ASSET}image_83098141.png`,
     imageClassName: 'scale-[1.08] origin-right',
     tagline: 'Expansive corner sanctuary with tailored reading lounge',
     description:
@@ -115,10 +118,10 @@ export const HOTEL_ROOMS: HotelRoom[] = [
     sizeSqm: 32,
     bedType: 'Queen Bed',
     maxGuests: 2,
-    image: '/assets/aistudio/image_c12b91bf.png',
+    image: `${ASSET}image_c12b91bf.png`,
     images: [
-      '/assets/aistudio/image_c12b91bf.png',
-      '/assets/aistudio/image_3cf4407d.png',
+      `${ASSET}image_c12b91bf.png`,
+      `${ASSET}image_3cf4407d.png`,
     ],
     transitionMode: 'blend',
     tagline: 'Warm recessed cove lighting with lounge chair and writing desk',
@@ -139,7 +142,7 @@ export const HOTEL_ROOMS: HotelRoom[] = [
     sizeSqm: 26,
     bedType: 'Double Bed',
     maxGuests: 2,
-    image: '/assets/aistudio/image_5660d5b7.png',
+    image: `${ASSET}image_5660d5b7.png`,
     imageClassName: 'scale-[1.03] origin-center',
     tagline: 'Warm sunlit room with sliding timber door, vanity mirror & lounge chair',
     description:
@@ -162,7 +165,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     description:
       'Step off Ogunmwenyi Road into a quiet walled sanctuary engineered for complete peace of mind. Redundant 24/7 power keeps every suite cool and illuminated around the clock, while dedicated fiber WiFi and uniformed 24/7 security let you work or rest without distraction.',
     detailLabel: 'Always-on infrastructure & gated calm in Irhirhi',
-    image: '/assets/aistudio/image_47f622ae.png',
+    image: `${ASSET}image_47f622ae.png`,
     imageAlt: 'Cavan Hotels brick and sandstone courtyard exterior framed by tropical greenery in Benin City',
   },
   {
@@ -184,7 +187,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     description:
       'Whether reserving our expansive ₦95,000 Executive Suite or a refined ₦35,000 Standard room, every space is prepared to an exacting standard. Predictable 12:00 PM check-in and check-out hours keep your Benin City itinerary seamless.',
     detailLabel: 'Executive Suite · Premium Suite · Deluxe · Standard',
-    image: '/assets/aistudio/image_402224c9.png',
+    image: `${ASSET}image_402224c9.png`,
     imageAlt: 'Cavan Hotels Executive Suite bedroom with recessed lighting and custom wooden bed',
   },
 ];
@@ -226,11 +229,11 @@ export const REVIEW_SUMMARY = {
   averageRating: 4.5,
   totalReviews: 32,
   breakdown: [
-    {stars: 5, percentage: 75},
-    {stars: 4, percentage: 16},
-    {stars: 3, percentage: 9},
-    {stars: 2, percentage: 0},
-    {stars: 1, percentage: 0},
+    { stars: 5, percentage: 75 },
+    { stars: 4, percentage: 16 },
+    { stars: 3, percentage: 9 },
+    { stars: 2, percentage: 0 },
+    { stars: 1, percentage: 0 },
   ],
 };
 
@@ -248,8 +251,7 @@ export const GUEST_REVIEWS: GuestReview[] = [
     author: 'Mayowa Adesina',
     source: 'Google',
     rating: 5,
-    quote:
-      'It’s an amazing place to be… A serene environment. You’re always treated like a king.',
+    quote: 'It’s an amazing place to be… A serene environment. You’re always treated like a king.',
     details: 'Vacation · Friends · Rooms 5 · Service 5 · Location 5 · Luxury, Quiet & Great value',
   },
   {
