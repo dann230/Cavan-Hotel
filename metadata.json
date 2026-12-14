@@ -1,0 +1,6 @@
+{
+  "name": "Cavan Hotels",
+  "description": "Where comfort meets luxury. Boutique hospitality, suites, dining, and seamless reservations in Benin City, Edo State.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
